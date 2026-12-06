@@ -1,0 +1,1 @@
+Los datos provienen de: https://www.kaggle.com/datasets/jtrotman/formula-1-race-data
