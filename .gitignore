@@ -223,3 +223,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datos generados localmente al correr el notebook 01
+data/processed/
